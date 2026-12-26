@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1,ROC_AUC,Brier,TP,FP,FN,TN,Mean predicted risk
+Baseline,0.9098,0.25,0.0024,0.0047,0.6194,0.0803,3,9,1254,12732,0.0896
+"Engineered, no SMOTE",0.9098,0.2,0.0016,0.0032,0.6374,0.0798,2,8,1255,12733,0.0893
+Engineered with SMOTE,0.6604,0.1361,0.5203,0.2158,0.6369,0.2322,654,4151,603,8590,0.4739
+Reference: same average risk for everyone,,,,,,0.0817,,,,,0.0898

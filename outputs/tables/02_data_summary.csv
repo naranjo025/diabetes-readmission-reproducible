@@ -1,0 +1,10 @@
+Measure,Value
+Hospital stays,101766
+Columns,50
+Unique patients,71518
+Patients with more than one stay,16773
+Readmitted within 30 days,11357
+Stays ending in death,1652
+Stays discharged to hospice,771
+Unknown gender,3
+Distinct primary diagnosis codes,716

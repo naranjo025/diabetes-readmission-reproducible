@@ -1,0 +1,8 @@
+Step,Rows
+Raw hospital stays,101766
+After removing unknown gender,101763
+After removing death and hospice discharges,99340
+After keeping each patient's first remaining stay,69987
+Train set,41992
+Validation set,13997
+Test set,13998

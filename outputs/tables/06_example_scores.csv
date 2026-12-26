@@ -1,0 +1,11 @@
+Row,Estimated risk (no SMOTE),Flag for follow-up (SMOTE model)
+1,0.077,False
+2,0.054,False
+3,0.107,True
+4,0.072,False
+5,0.053,False
+6,0.105,True
+7,0.115,True
+8,0.063,False
+9,0.13,True
+10,0.076,False
